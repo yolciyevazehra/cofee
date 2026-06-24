@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Coffee Website</title>
+</head>
+
+<body>
+    <header class="absolute top-0 left-0 w-full z-50 py-6">
+        <div class="container mx-auto flex items-center justify-between px-6">
+
+            <div class="logo w-24">
+                <img src="img/logo.png" alt="Logo">
+            </div>
+
+            <nav class="hidden lg:flex gap-8 text-white font-medium">
+                <a href="">HOME</a>
+                <a href="">ABOUT</a>
+                <a href="">COFFEE</a>
+                <a href="">REVIEW</a>
+                <a href="">BLOG</a>
+                <a href="">PAGES ▾</a>
+            </nav>
+
+            <div class="hidden md:flex text-white text-sm flex-col items-end">
+                <p>Mon-Fri: 8am to 2pm Sat-Sun: 11am to 4pm</p>
+                <p>(012) 6985 236 7512</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative h-screen bg-cover bg-center flex items-center"
+        style="background-image: url('img/header-bg.jpg');">
+        <div class="container mx-auto px-6">
+            <div class="max-w-2xl">
+                <p class="text-white uppercase tracking-widest mb-4">Now you can feel the energy</p>
+                <h1 class="text-6xl font-bold text-white mb-8">Start your day with a black Coffee</h1>
+                <button class="bg-white text-black px-10 py-3 font-bold hover:bg-gray-200 transition">BUY NOW</button>
+            </div>
+        </div>
+    </section>
+    <main>
+        <section class="py-20 bg-white">
+            <div class="container mx-auto flex flex-col md:flex-row items-center gap-12 px-6">
+
+                <div class="w-full md:w-1/2 relative group">
+                    <img src="img/video-bg.jpg" alt="Live Coffee" class="w-full rounded-lg shadow-lg">
+
+                    <div class="absolute inset-0 bg-black bg-opacity-80 rounded-lg flex items-center justify-center">
+                        <button
+                            class="w-16 h-16 bg-transparent rounded-full flex items-center justify-center transition-all duration-300">
+                            <img src="img/play-icon.png" alt="">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-1/2">
+                    <h4 class="text-yellow-600 font-bold tracking-widest mb-2 uppercase text-sm">Live Coffee Making
+                        Process</h4>
+                    <h2 class="text-4xl font-bold mb-6">We Telecast our Coffee Making Live</h2>
+                    <p class="text-gray-600 mb-6">We are here to listen from you deliver excellence.</p>
+                    <p class="text-gray-500 italic">Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                </div>
+            </div>
+        </section>
+        <section class="py-16 bg-gray-50" style="background-image: url('img/menu-bg.jpg');">
+            <div class="max-w-6xl mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-2">What kind of Coffee we serve for you</h2>
+                <p class="text-gray-500 mb-12">Who are in extremely love with eco friendly system.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Cappuccino</h3>
+                            <span class="text-lg font-bold text-[#b68834]">$49</span>
+                        </div>
+                        <p class="text-gray-500 text-sm text-left">
+                            Usage of the Internet is becoming more common due to rapid advance.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Americano</h3>
+                            <span class="text-lg font-bold text-[#b68834]">$49</span>
+                        </div>
+                        <p class="text-gray-500 text-sm text-left">
+                            Usage of the Internet is becoming more common due to rapid advance.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Espresso</h3>
+                            <span class="text-lg font-bold text-[#b68834]">$49</span>
+                        </div>
+                        <p class="text-gray-500 text-sm text-left">
+                            Usage of the Internet is becoming more common due to rapid advance.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Macchiato</h3>
+                            <span class="text-lg font-bold text-[#b68834]">$49</span>
+                        </div>
+                        <p class="text-gray-500 text-sm text-left">
+                            Usage of the Internet is becoming more common due to rapid advance.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Mocha</h3>
+                            <span class="text-lg font-bold text-[#b68834]">$49</span>
+                        </div>
+                        <p class="text-gray-500 text-sm text-left">
+                            Usage of the Internet is becoming more common due to rapid advance.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Coffee Latte</h3>
+                            <span class="text-lg font-bold text-[#b68834]">$49</span>
+                        </div>
+                        <p class="text-gray-500 text-sm text-left">
+                            Usage of the Internet is becoming more common due to rapid advance.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Piccolo Latte</h3>
+                            <span class="text-lg font-bold text-[#b68834]">$49</span>
+                        </div>
+                        <p class="text-gray-500 text-sm text-left">
+                            Usage of the Internet is becoming more common due to rapid advance.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Ristretto</h3>
+                            <span class="text-lg font-bold text-[#b68834]">$49</span>
+                        </div>
+                        <p class="text-gray-500 text-sm text-left">
+                            Usage of the Internet is becoming more common due to rapid advance.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Affogato</h3>
+                            <span class="text-lg font-bold text-[#b68834]">$49</span>
+                        </div>
+                        <p class="text-gray-500 text-sm text-left">
+                            Usage of the Internet is becoming more common due to rapid advance.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section class="max-w-6xl mx-auto py-16 px-4 text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-2">What kind of Coffee we serve for you</h2>
+            <p class="text-gray-500 mb-12">Who are in extremely love with eco friendly system.</p>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+
+                <div class="md:col-span-3 flex flex-col gap-4">
+                    <img src="img/g1.jpg" alt="Coffee 1" class="w-full h-64 object-cover rounded-lg">
+                    <img src="img/g2.jpg" alt="Coffee 2" class="w-full h-64 object-cover rounded-lg">
+                </div>
+
+                <div class="md:col-span-6">
+                    <img src="img/g3.jpg" alt="Coffee 3" class="w-full h-[528px] object-cover rounded-lg">
+                </div>
+
+                <div class="md:col-span-3 flex flex-col gap-4">
+                    <img src="img/g4.jpg" alt="Coffee 4" class="w-full h-64 object-cover rounded-lg">
+                    <img src="img/g5.jpg" alt="Coffee 5" class="w-full h-64 object-cover rounded-lg">
+                </div>
+
+            </div>
+        </section>
+        <section class="bg-[#B58D43] py-16 px-6 text-white">
+            <div class="max-w-6xl mx-auto">
+
+                <!-- Başlıq Hissəsi -->
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4">What kind of Coffee we serve for you</h2>
+                    <p class="text-lg opacity-90">Who are in extremely love with eco friendly system.</p>
+                </div>
+
+                <!-- Kartlar Hissəsi -->
+                <div class="grid md:grid-cols-2 gap-12 mb-20">
+                    <!-- Kart 1 -->
+                    <div>
+                        <img src="img/r1.png" alt="Icon" class="mb-4 h-10">
+                        <h3 class="text-xl font-semibold mb-2">lorem ipusm <span class="text-[#B58D43]">★★★☆☆</span>
+                        </h3>
+                        <p class="opacity-80 leading-relaxed">Accessories Here you can find the best computer accessory
+                            for your laptop, monitor, printer, scanner, speaker. Here you can find the best computer
+                            accessory for your laptop, monitor, printer, scanner, speaker.</p>
+                    </div>
+                    <div>
+                        <img src="img/r2.png" alt="Icon" class="mb-4 h-10">
+                        <h3 class="text-xl font-semibold mb-2">lorem ipusm <span class="text-[#B58D43]">★★★★☆</span>
+                        </h3>
+                        <p class="opacity-80 leading-relaxed">Accessories Here you can find the best computer accessory
+                            for your laptop, monitor, printer, scanner, speaker. Here you can find the best computer
+                            accessory for your laptop, monitor, printer, scanner, speaker.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center border-t border-white/20 pt-12">
+                    <div>
+                        <div class="text-5xl font-light mb-2">2536</div>
+                        <div class="text-sm uppercase tracking-widest">Happy Client</div>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-light mb-2">7562</div>
+                        <div class="text-sm uppercase tracking-widest">Total Projects</div>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-light mb-2">2013</div>
+                        <div class="text-sm uppercase tracking-widest">Cups Coffee</div>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-light mb-2">10536</div>
+                        <div class="text-sm uppercase tracking-widest">Total Submitted</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section class="py-16 bg-white">
+            <div class="max-w-6xl mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-4">What kind of Coffee we serve for you</h2>
+                    <p class="text-gray-500">Who are in extremely love with eco friendly system.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="flex flex-col">
+                        <img src="img/b1.jpg" alt="Coffee" class="rounded-2xl w-full h-64 object-cover mb-4">
+                        <div class="flex gap-2 mb-3">
+                            <span
+                                class="px-3 py-1 bg-gray-100 hover:bg-[#B58D43] text-xs rounded-full text-gray-600 hover:text-white">Travel</span>
+                            <span
+                                class="px-3 py-1 bg-gray-100 hover:bg-[#B58D43] text-xs rounded-full text-gray-600 hover:text-white">Life
+                                Style</span>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Portable latest Fashion for young women</h3>
+                        <p class="text-gray-600 text-sm mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+                            sed do eiusmod tempor incididunt ut labore et dolore.</p>
+                        <span class="text-gray-400 text-xs">31st January, 2018</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <img src="img/b2.jpg" alt="Coffee" class="rounded-2xl w-full h-64 object-cover mb-4">
+                        <div class="flex gap-2 mb-3">
+                            <span
+                                class="px-3 py-1 bg-gray-100 hover:bg-[#B58D43] text-xs rounded-full text-gray-600 hover:text-white">Travel</span>
+                            <span
+                                class="px-3 py-1 bg-gray-100 hover:bg-[#B58D43] text-xs rounded-full text-gray-600 hover:text-white">Life
+                                Style</span>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Portable latest Fashion for young women</h3>
+                        <p class="text-gray-600 text-sm mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+                            sed do eiusmod tempor incididunt ut labore et dolore.</p>
+                        <span class="text-gray-400 text-xs">31st January, 2018</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section class="relative w-full py-20 bg-cover bg-center bg-no-repeat"
+            style="background-image: url('img/footer-bg.jpg');">
+            <div class="absolute inset-0"></div>
+
+            <div class="relative z-10 container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-white">
+                <div>
+                    <h3 class="font-bold mb-4">About Us</h3>
+                    <p class="text-sm opacity-80 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                        eiusmod tempor incididunt ut labore dolore magna aliqua.</p>
+                    <p class="text-xs">Copyright ©2026 All rights reserved | This template is made with ♡ by Colorlib
+                    </p>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Newsletter</h3>
+                    <p class="text-sm mb-4">Stay update with our latest</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Enter Email" class="p-2 w-full text-black outline-none" />
+                        <button class="bg-yellow-700 p-2 text-white">→</button>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Follow Us</h3>
+                    <p class="text-sm mb-4">Let us be social</p>
+                    <div class="flex gap-4">
+                        <span>f</span> <span>t</span> <span>in</span> <span>be</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
